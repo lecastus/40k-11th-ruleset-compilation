@@ -1,4 +1,5 @@
 """Acervo pessoal de Warhammer 40,000 11e. Python 3.10+, sem pip."""
+from concurrent.futures import ThreadPoolExecutor
 import argparse
 import csv
 import datetime as dt
@@ -187,7 +188,7 @@ class Capture:
             raise ValueError('O Wahapedia mudou a página de exportação')
         names = spreadsheet(self.fetch('wah/Export.xlsx', spec))
         marker = get(WA + 'Last_update.csv')
-        for name in names:
+        def download(name):
             data = self.fetch('csv/' + name + '.csv', WA + name + '.csv')
             try:
                 cols, rows = parse(data, name)
@@ -200,7 +201,9 @@ class Capture:
             except ValueError as e:
                 self.errors[name] = str(e)
                 print('Erro', name, str(e)[:240])
-        if marker != get(WA + 'Last_update.csv'):
+        with ThreadPoolExecutor(2) as pool:
+            list(pool.map(download, names))
+        if self.errors or marker != get(WA + 'Last_update.csv'):
             raise ValueError('Exportação incompleta ou alterada durante a leitura. ' + str(self.errors))
         return names
 
@@ -210,7 +213,8 @@ class Capture:
         targets = {'gw-' + str(i): u for i,u in enumerate(CONF['gw'])}
         targets.update({x or 'appendix': WA+'the-rules/'+(x+'/' if x else '') for x in CONF['rules']})
         targets.update({x: WA+'factions/'+x+'/' for x in CONF['factions']})
-        for key, url in targets.items():
+        def download_page(item):
+            key, url = item
             try:
                 b = self.fetch('html/' + key + '.html', url)
                 page = Page(b.decode('utf8'))
@@ -221,11 +225,15 @@ class Capture:
                     u = urljoin(url, link).split('#')[0].split('?')[0].replace(' ', '%20')
                     if u.startswith(GW+'eng_') and u.endswith('.pdf') and re.search(
                             r'core_rules|faction_pack|universal_rules|event_companion|munitorum|balance_dataslate', u):
-                        if unquote(u) not in {unquote(v) for v in pdfs}:
+                        if unquote(u) not in {unquote(v) for v in list(pdfs)}:
                             pdfs[u] = 'revisar-' + digest(u.encode())[:12]
             except Exception as e:
                 self.errors[key] = str(e)
-        for url,key in pdfs.items():
+        with ThreadPoolExecutor(2) as pool:
+            list(pool.map(download_page, targets.items()))
+        print("Documentos GW detectados:", len(pdfs), flush=True)
+        def download_pdf(item):
+            url, key = item
             pdf = 'pdf/'+key+'.pdf'
             try:
                 self.fetch(pdf, url)
@@ -236,6 +244,8 @@ class Capture:
                                    timeout=50, check=True, stderr=subprocess.DEVNULL)
             except Exception as e:
                 self.errors[key] = str(e)
+        with ThreadPoolExecutor(4) as pool:
+            list(pool.map(download_pdf, sorted(pdfs.items())))
         print('Documentos:', len(pdfs), 'PDFs previstos.', 'Pendências:', self.errors, flush=True)
 
 
@@ -410,7 +420,7 @@ def query_unit(db, query):
 def catalog(db, directory, dest):
     """Índice público de nomes, URLs e cobertura. Não inclui texto de regras."""
     meta = json.loads((directory/'manifesto.json').read_text('utf8'))
-    src = {r['id']:r for r in db.execute('SELECT * FROM Source')}
+    src = {r['id']:dict(r) for r in db.execute('SELECT * FROM Source')}
     report = ['# Índice das unidades','',
               'Fonte [Wahapedia 11ed]('+CONF['export']+'). Exportação de '+
               db.execute('SELECT * FROM Last_update').fetchone()[0]+'.','',
@@ -451,7 +461,8 @@ def catalog(db, directory, dest):
     report += ['','## Documentos consultáveis','','[Manifesto de arquivos e hashes](fontes.json)','',
                'Pendências de coleta nesta execução: '+(', '.join(meta['pendencias']) or 'nenhuma')+'.']
     write(dest/'README.md','\n'.join(report)+'\n')
-    dump(dest/'fontes.json',{k:meta[k] for k in ('edition','captura','arquivos','tabelas','pendencias')})
+    dump(dest/'fontes.json',{k:dict(sorted(meta[k].items())) if isinstance(meta[k],dict) else meta[k]
+                             for k in ('edition','captura','arquivos','tabelas','pendencias')})
     print('Indexadas',total,'fichas. Marcadores de origem:',
           [tuple(r) for r in db.execute('SELECT legend,virtual,count(*) FROM Datasheets GROUP BY 1,2')])
     print('Links 11ed:',db.execute("SELECT count(*) FROM Datasheets WHERE link LIKE '%/wh40k11ed/%'").fetchone()[0])

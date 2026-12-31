@@ -30,3 +30,22 @@ class Integrity(unittest.TestCase):
         self.assertEqual(rows,[['001', 'abc\ndef', 'z']])
         with self.assertRaises(ValueError):
             w.parse(b'id|text|x|\n001|abc|','Exemplo')
+
+    def test_catalog(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as name:
+            folder = w.Path(name)
+            w.dump(folder/'manifesto.json',dict(edition=11,captura='test',arquivos={},
+                        tabelas={'Datasheets':1},pendencias={}))
+            db = w.sqlite3.connect(':memory:')
+            db.row_factory = w.sqlite3.Row
+            db.executescript("""
+                CREATE TABLE Source AS SELECT 's' id, 'Book' name, '11' edition;
+                CREATE TABLE Last_update AS SELECT 'data' last_update;
+                CREATE TABLE Factions AS SELECT 'f' id, 'Example' name;
+                CREATE TABLE Datasheets AS SELECT '0001' id,'f' faction_id,'s' source_id,
+                    'Unit' name,'0' legend,'0' virtual,'https://wahapedia.ru/wh40k11ed/abc' link;
+            """)
+            w.catalog(db, folder, folder/'indice')
+            self.assertIn('Book | 11', (folder/'indice/f.md').read_text('utf8'))
+            db.close()
