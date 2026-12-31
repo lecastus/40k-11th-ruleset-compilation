@@ -4,5 +4,5 @@
 
 Valores brutos da exportação. Verifique a vigência antes de usar uma ficha.
 
-| ID | Ficha | Obra de origem | Edição | Legends | Virtual |
-|---|---|---|---|---|---|
+| ID | Ficha | Obra de origem | Edição | Virtual |
+|---|---|---|---|---|

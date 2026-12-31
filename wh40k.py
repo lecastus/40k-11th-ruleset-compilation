@@ -401,9 +401,10 @@ def query_unit(db, query):
     sheet = rows[0]
     show('Datasheets',rows)
     show('Factions',select(db,'Factions','id',sheet['faction_id']))
-    show('Source',select(db,'Source','id',sheet['source_id']))
-    if sheet['legend'].lower() not in ('','0','false','no','n'):
-        print('ATENÇÃO: confira o indicador Legends e a elegibilidade no evento.')
+    source = select(db,'Source','id',sheet['source_id'])
+    show('Source',source)
+    if not source or any(r['edition'] != '11' or 'legend' in (r['name']+' '+r['type']).lower() for r in source):
+        print('ATENÇÃO: verificar publicação de origem, adaptação e elegibilidade no evento.')
     links = {'ability_id':'Abilities','stratagem_id':'Stratagems','enhancement_id':'Enhancements',
              'detachment_ability_id':'Detachment_abilities'}
     for (table,) in db.execute("SELECT name FROM sqlite_master WHERE type='table' AND name GLOB 'Datasheets_*' ORDER BY name"):
@@ -445,8 +446,8 @@ def catalog(db, directory, dest):
         total += len(units)
         lines = ['# '+title,'','[Todas as facções](README.md) · [Análise](../docs/faccoes.md)','',
                  'Valores brutos da exportação. Verifique a vigência antes de usar uma ficha.','',
-                 '| ID | Ficha | Obra de origem | Edição | Legends | Virtual |',
-                 '|---|---|---|---|---|---|']
+                 '| ID | Ficha | Obra de origem | Edição | Virtual |',
+                 '|---|---|---|---|---|']
         for r in units:
             source = src.get(r['source_id'],{})
             name = plain(r['name']).replace('|','/').replace('[','(').replace(']',')')
@@ -458,7 +459,7 @@ def catalog(db, directory, dest):
             else:
                 name += ' (revisar link)'
             fields = [r['id'],name,plain(source.get('name','?')),source.get('edition','?'),
-                      r['legend'] or '—',r['virtual'] or '—']
+                      r['virtual'] or '—']
             lines.append('| '+' | '.join(fields)+' |')
         write(dest/(fid+'.md'),'\n'.join(lines)+'\n')
     if total != meta['tabelas']['Datasheets']:
@@ -471,7 +472,7 @@ def catalog(db, directory, dest):
     dump(dest/'fontes.json',{k:dict(sorted(meta[k].items())) if isinstance(meta[k],dict) else meta[k]
                              for k in ('edition','captura','arquivos','tabelas','pendencias')})
     print('Indexadas',total,'fichas. Marcadores de origem:',
-          [tuple(r) for r in db.execute('SELECT legend,virtual,count(*) FROM Datasheets GROUP BY 1,2')])
+          [tuple(r) for r in db.execute('SELECT virtual,count(*) FROM Datasheets GROUP BY 1')])
     print('Links 11ed:',db.execute("SELECT count(*) FROM Datasheets WHERE link LIKE '%/wh40k11ed/%'").fetchone()[0])
 
 
@@ -516,7 +517,7 @@ def main():
             for r in rows:
                 show('Detachments',select(db,'Detachments','faction_id',r['id']))
                 for u in select(db,'Datasheets','faction_id',r['id']):
-                    print(u['id'],u['name'],'legend='+u['legend'],u['link'])
+                    print(u['id'],u['name'],'source_id='+u['source_id'],u['link'])
     db.close()
 
 

@@ -30,12 +30,12 @@ Depois da primeira captura, `ficha`, `faccao`, `buscar`, `verificar` e `reindexa
 
 | Pergunta | Tabelas ou arquivo | Chave e cuidado |
 |---|---|---|
-| Qual ficha é esta? | Factions, Datasheets, Source | Cruze faction_id e source_id com id das respectivas tabelas. Confira edition, legend, virtual e a versão da errata. |
+| Qual ficha é esta? | Factions, Datasheets, Source | Cruze faction_id e source_id com id das respectivas tabelas. Confira edition, name e type da obra, virtual e a versão da errata. O campo legend traz narrativa, sem relação com o status Legends. |
 | Qual o perfil? | Datasheets_models, Datasheets_keywords, Datasheets_unit_composition | datasheet_id. Confira modelo específico, tamanho e palavra-chave de facção. |
 | Quanto custa e quais armas leva? | Datasheets_models_cost, Datasheets_options, Datasheets_wargear | datasheet_id e line. Confira custo do tamanho escolhido, equipamento alternativo e pontos atuais na GW. |
 | Quais habilidades valem? | Datasheets_abilities, Abilities | Ligue ability_id a id quando existir. Muitas habilidades têm texto específico na própria linha. |
 | Quem pode acompanhar? | Datasheets_leader e Datasheets | Consulte leader_id e attached_id nos dois sentidos. Confirme Support e limitações em §19 e na ficha. |
-| Quais destacamentos e DP? | Detachments, Detachments_chapter_dp, Detachment_abilities, Datasheets_detachment_abilities | Cruze detachment_id e detachment_ability_id. Confira type, legend, capítulo e Force Disposition. |
+| Quais destacamentos e DP? | Detachments, Detachments_chapter_dp, Detachment_abilities, Datasheets_detachment_abilities | Cruze detachment_id e detachment_ability_id. Confira type, capítulo e Force Disposition. |
 | Posso usar um estratagema? | Datasheets_stratagems, Stratagems | Ligue stratagem_id a id. Confirme a fase, custo, alvo, destacamento e regra universal atualizada. |
 | E uma melhoria? | Datasheets_enhancements, Enhancements, Enhancements_wargear | enhancement_id e detachment_id. Confira o portador, Upgrade, custo e unidade anexada. |
 | Qual a atualização? | Last_update e manifesto.json | Data da exportação, hashes e links. A vigência da GW é apurada em separado. |

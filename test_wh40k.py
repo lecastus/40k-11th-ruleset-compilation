@@ -44,8 +44,9 @@ class Integrity(unittest.TestCase):
                 CREATE TABLE Last_update AS SELECT 'data' last_update;
                 CREATE TABLE Factions AS SELECT 'f' id, 'Example' name;
                 CREATE TABLE Datasheets AS SELECT '0001' id,'f' faction_id,'s' source_id,
-                    'Unit' name,'0' legend,'0' virtual,'https://wahapedia.ru/wh40k11ed/abc' link;
+                    'Unit' name,'Texto narrativo privado' legend,'0' virtual,'https://wahapedia.ru/wh40k11ed/abc' link;
             """)
             w.catalog(db, folder, folder/'indice')
             self.assertIn('Book | 11', (folder/'indice/f.md').read_text('utf8'))
+            self.assertNotIn('Texto narrativo privado', (folder/'indice/f.md').read_text('utf8'))
             db.close()

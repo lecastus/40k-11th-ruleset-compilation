@@ -12,7 +12,7 @@ Leia a [skill do projeto](.agents/skills/warhammer-40k-11/SKILL.md). Antes de af
 | Mecânica geral | [docs/regras.md](docs/regras.md) | §§01–06 conceitos e ataques, 07–12 turno, 13–16 terreno e táticas, 17–23 regras avançadas, 24 habilidades e 25 listas. |
 | Missão e torneio | [docs/matched-play.md](docs/matched-play.md) | Diferencie Mission Deck 2026–27 de Event Companion. Confira layouts, janelas de pontuação, ações e CP. |
 | Regras de exército | [docs/faccoes.md](docs/faccoes.md) | 24 perfis, 11 capítulos, indicação de unidades e categoria Unbound Adversaries. |
-| Unidade ou capítulo | [indice/README.md](indice/README.md) | Abra o arquivo da sigla, por exemplo [LoV](indice/LoV.md). Consulte ID, nome, obra, edição de origem, flags e link. |
+| Unidade ou capítulo | [indice/README.md](indice/README.md) | Abra o arquivo da sigla, por exemplo [LoV](indice/LoV.md). Consulte ID, nome, obra, edição de origem, indicador virtual e link. O campo legend do CSV é narrativo. Confira Legends na fonte e no regulamento. |
 | Fontes iniciais | [fontes.json](fontes.json) | Endereços GW, exportação, páginas de facção e PDFs conhecidos. É uma lista de partida. |
 | O que foi efetivamente coletado | [indice/fontes.json](indice/fontes.json) | URLs e hashes, quantidade por tabela e falhas da execução. Data da coleta difere de publicação e vigência. |
 | Importar e auditar | [docs/atualizacao.md](docs/atualizacao.md) | Rotina, verificações e recuperação. Atalho para Windows em [Atualizar-40k.cmd](Atualizar-40k.cmd). Implementação em [wh40k.py](wh40k.py), testes em [test_wh40k.py](test_wh40k.py) e [workflow](.github/workflows/verificar.yml). |

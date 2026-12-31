@@ -24,7 +24,7 @@ Combine o tamanho, a temporada e o pacote. O [Mission Deck 2026–27](https://wa
 |---|---|
 | 01 · p. 8 | Identifique quem é o jogador ativo e qual modelo ou unidade recebe o efeito. Meça a menor distância válida. “Within” exige alguma parte no limite. “Wholly within” exige a peça inteira, ou todos os modelos se for a unidade inteira. Em Leadership, 2D6 deve alcançar ao menos um Ld da unidade. |
 | 02 · p. 10 | Leia composição, perfil, dano sofrido, equipamento, habilidades e palavras-chave. Separe atributos do modelo e da arma. OC “–” não equivale a um número disponível para um bônus comum. |
-| 03 · p. 12 | Confira trajetória, distância e posição final. Unidade com múltiplos modelos forma um grupo. Cada modelo precisa de um vizinho a até 2″ horizontais e 5″ verticais e de todos os demais a até 9″ horizontais e 5″ verticais. Engajamento usa 2″ horizontais e 5″ verticais. |
+| 03 · p. 12 | Confira trajetória, distância e posição final. Unidade com múltiplos modelos forma um grupo. Cada modelo precisa de um vizinho a até 2″ horizontais e 5″ verticais e de todos os demais a até 9″ horizontais e 5″ verticais. Se perder coerência por baixas, confira a remoção de modelos no fim do turno. Engajamento usa 2″ horizontais e 5″ verticais. |
 | 04 · p. 16 | Selecione armas, declare alvos e só então resolva os ataques. Confira quais modelos têm alcance e visibilidade. Separe perfis, alvos e efeitos que tornam os ataques diferentes. Confira a regra específica para dividir ataques de combate. |
 | 05 · p. 18 | Acerte com BS ou WS e depois compare S e T. Se S for pelo menos o dobro, 2+. Maior, 3+. Igual, 4+. Menor, 5+. Metade ou menos, 6+. Antes dos saves forme os grupos de alocação e declare a ordem legal. Atribua resultados do menor para o maior e respeite modelos já feridos dentro do grupo. Resolva dano e efeitos que evitam perder feridas. |
 | 06 · p. 24 | Determine visibilidade do ponto de vista do modelo relevante. Separe feridas mortais, dano normal e testes de perigo. Confira origem, quantidade e momento antes de retirar baixas. |
@@ -74,7 +74,7 @@ O [Universal Rules Updates 1.1](https://assets.warhammer-community.com/eng_wh40k
 - Uma permissão genérica de estratagema por 0 CP reduz o custo em 1 CP. Um estratagema de 2 CP passa a 1 CP. Para repetir além de um limite, a autorização precisa identificar o estratagema.
 - A proteção de 12″ em estratagemas com as formulações especificadas passa a 18″. Não estenda isso a toda habilidade com alcance de 12″.
 - O estratagema que cria uma nova unidade idêntica à destruída recebe limite de uma vez por batalha. Não aplique esse limite a qualquer regra de retorno de modelos.
-- Decida o desembarque especial conforme a permissão concedida e §§18.06–07. Uma permissão para carregar após desembarcar de veículo que fez movimento normal usa Assault Disembark.
+- Decida o desembarque especial conforme a permissão concedida e §§18.06–07. Uma permissão para carregar após desembarcar de veículo que fez movimento normal usa Assault Disembark. Quando a regra permite desembarcar depois de um avanço do transporte, use Shock Disembark.
 - [Revisão de dezembro](https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week/) modifica, entre outros pontos, movimento de veículos, emergência e a interação de Stealth com Ignores Cover. Aplique a redação atual junto da regra de origem.
 
 ## Exemplos para testar uma decisão
