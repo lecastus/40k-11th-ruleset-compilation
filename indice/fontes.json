@@ -1,0 +1,911 @@
+{
+  "edition": 11,
+  "captura": "2026-12-31T23:44:40.199535+00:00",
+  "arquivos": {
+    "csv/Abilities.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Abilities.csv",
+      "bytes": 204100,
+      "sha256": "46c759a03c609b0f34a2df23744473685ab4eb10c3977b75b8dd7e713982dbb0"
+    },
+    "csv/Datasheets.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets.csv",
+      "bytes": 789500,
+      "sha256": "e897d4a40f3149c45e5fdac57839328f6354bbcefd20a7237d834774267cfaea"
+    },
+    "csv/Datasheets_abilities.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_abilities.csv",
+      "bytes": 870104,
+      "sha256": "bdf7ed3213498bdf4b0dd22f4bef8c6565b6abcf9c019426d0cfdf3043dbf141"
+    },
+    "csv/Datasheets_detachment_abilities.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_detachment_abilities.csv",
+      "bytes": 192496,
+      "sha256": "5a590ca6125942c331b27e1af3d8ca456b590d97a83c8edf32aa9a3f97b2a3f9"
+    },
+    "csv/Datasheets_enhancements.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_enhancements.csv",
+      "bytes": 186433,
+      "sha256": "7a250b9f1f8a22cf0c80b70d826d46e6e43ec46f45de8b0ad8fe7950f390fd5d"
+    },
+    "csv/Datasheets_keywords.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_keywords.csv",
+      "bytes": 363273,
+      "sha256": "e9c478b0b26cc6c7c4f20346acdfbd7a44948f2bb33826eab7467f0424df5f8a"
+    },
+    "csv/Datasheets_leader.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_leader.csv",
+      "bytes": 27725,
+      "sha256": "7facc0449570724fc33df1b9b9c2512a34b578fbd0b3249f44b520dde812a670"
+    },
+    "csv/Datasheets_models.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_models.csv",
+      "bytes": 100510,
+      "sha256": "5a266043e75481a3225d88ba7d35729efc94e706954cc0f5e86df9c7e7e0acd6"
+    },
+    "csv/Datasheets_models_cost.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_models_cost.csv",
+      "bytes": 168798,
+      "sha256": "19da269197721b19235257759474b8fbd3e13562897a0dbb09491c1e063584af"
+    },
+    "csv/Datasheets_options.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_options.csv",
+      "bytes": 302372,
+      "sha256": "a1f66cd05e919ba12f08e67ebd988580b25709e19fd60b284fa5de7adc02a805"
+    },
+    "csv/Datasheets_stratagems.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_stratagems.csv",
+      "bytes": 1372881,
+      "sha256": "842204c586e73365c4487b129ed5761ce143a0ae2a718426ea01c5c634ce1692"
+    },
+    "csv/Datasheets_unit_composition.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_unit_composition.csv",
+      "bytes": 77198,
+      "sha256": "d47d59acf63630772ced5ca7bb01f0378a4b1cf045ee3a7646b01ec1f2921fa9"
+    },
+    "csv/Datasheets_wargear.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Datasheets_wargear.csv",
+      "bytes": 535461,
+      "sha256": "630e036443fca594b125fd934d59efec464006881e58464e62f2ed7bd8e1f3ec"
+    },
+    "csv/Detachment_abilities.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Detachment_abilities.csv",
+      "bytes": 292508,
+      "sha256": "5ab2227cb5be4a9fd8b6fe6f1299516d7beae9f44aa829a58a6ddb4dceb0f587"
+    },
+    "csv/Detachments.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Detachments.csv",
+      "bytes": 127633,
+      "sha256": "824f975248c49fed9449ec95201518a1437d287531d53cf43a4fe82586ee5e8b"
+    },
+    "csv/Detachments_chapter_dp.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Detachments_chapter_dp.csv",
+      "bytes": 30,
+      "sha256": "714f5f72254c42bbcd5a45e0c9aecec1a7eb69bca018f1efb7d0d2e2c0de0e07"
+    },
+    "csv/Enhancements.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Enhancements.csv",
+      "bytes": 424992,
+      "sha256": "f7cf8ac1e61f7b0c2324dea319619239cbc7eb49ef82e67f796a9601a2f8bd10"
+    },
+    "csv/Enhancements_wargear.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Enhancements_wargear.csv",
+      "bytes": 777,
+      "sha256": "0e59e4d13849d5509ee6a2943515b64152f5455db5472587c65b9ca57f25c34d"
+    },
+    "csv/Factions.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Factions.csv",
+      "bytes": 1876,
+      "sha256": "d5038518059e5deeafa8d74e814a51598929a45c2864d3056c92c8629e7d4608"
+    },
+    "csv/Last_update.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Last_update.csv",
+      "bytes": 39,
+      "sha256": "6c15efb53630b4f6e46d45a45036fd28f400dceb3ea519b83ca72709f6fead01"
+    },
+    "csv/Source.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Source.csv",
+      "bytes": 8039,
+      "sha256": "09fdde7a6f80872a9c7c7ec3a805dbe7846de38f118be3b8fd90171d71a5370d"
+    },
+    "csv/Stratagems.csv": {
+      "url": "https://wahapedia.ru/wh40k11ed/Stratagems.csv",
+      "bytes": 1040611,
+      "sha256": "78b789d99167af29ac69d665b65722cd1d79966492a569890c0bb871673919cd"
+    },
+    "html/adepta-sororitas.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/adepta-sororitas/",
+      "bytes": 630237,
+      "sha256": "956e527c70a84372f9cd5c5458d23ac1cb91eb2d607d257f99f0909bfacd5400"
+    },
+    "html/adeptus-custodes.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-custodes/",
+      "bytes": 523626,
+      "sha256": "88779b2881036a4eda9b353668318aa055bab69075827f55fe29ea036e154fe7"
+    },
+    "html/adeptus-mechanicus.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-mechanicus/",
+      "bytes": 716103,
+      "sha256": "edd880ddbfae4e34cbba0ce20149681c0a1af129ee4fdc8630a9f140b12063b4"
+    },
+    "html/adeptus-titanicus.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/adeptus-titanicus/",
+      "bytes": 109370,
+      "sha256": "7c7a343673fbb22006ee4c5e3784a405a57d284ef956026ecc7f0f35b7e97d28"
+    },
+    "html/aeldari.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/aeldari/",
+      "bytes": 1089030,
+      "sha256": "f1e0c44a89319a04dbe52b68712fc19a210f7d04ae349c92b19d40ce7a690a3c"
+    },
+    "html/appendix.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/the-rules/",
+      "bytes": 269047,
+      "sha256": "8a149f295d956dd8ee94edf317c7b3f1ab27e9dd422b78bb1750a919786998cf"
+    },
+    "html/astra-militarum.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/astra-militarum/",
+      "bytes": 1039708,
+      "sha256": "221469d0c217aa37236cdddcdf2d749594190af9516f24456c4d1be11e43629b"
+    },
+    "html/chaos-daemons.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/",
+      "bytes": 1046590,
+      "sha256": "0db6d7827bf306cc03d01dd5a701cd1af3f577dc3ef4aedd41928c59ad7f3ce1"
+    },
+    "html/chaos-knights.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-knights/",
+      "bytes": 603971,
+      "sha256": "61b0909f4e26eb111404296a5ee464be69c7f700c080ba73d40535c529942988"
+    },
+    "html/chaos-space-marines.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/chaos-space-marines/",
+      "bytes": 1134733,
+      "sha256": "3126a060515fcbe7ec61629fb38c88c2972b402b0b8bba9356253779a253298b"
+    },
+    "html/core-rules.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/the-rules/core-rules/",
+      "bytes": 808568,
+      "sha256": "011b6c43f383c715beef778913235edcf44b0d43024f55a9ff536f7746925fda"
+    },
+    "html/death-guard.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/death-guard/",
+      "bytes": 721990,
+      "sha256": "bb265cd388f3eba8ee0dc0a503305280174337b63a7aee6f0867924033434f32"
+    },
+    "html/drukhari.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/drukhari/",
+      "bytes": 866660,
+      "sha256": "53576c30df016fe40db0baa43d2fcbeea83a8b3cefc3788004cd467db605e852"
+    },
+    "html/emperor-s-children.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/emperor-s-children/",
+      "bytes": 741405,
+      "sha256": "ea741bba0d63c79fa3d94dbff5fe5c4742afd5b993fd3fda53ca065a933163f3"
+    },
+    "html/genestealer-cults.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/genestealer-cults/",
+      "bytes": 1095479,
+      "sha256": "777e593005feafe9e46e74fbe03893e0b0062b500ec747f52d4123a04334226d"
+    },
+    "html/grey-knights.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/grey-knights/",
+      "bytes": 641626,
+      "sha256": "cf379ac601c53b48f66f41c641811020c77b2393a4f98913b3c378d87e6798df"
+    },
+    "html/gw-0.html": {
+      "url": "https://www.warhammer-community.com/en-gb/downloads/warhammer-40000/",
+      "bytes": 351193,
+      "sha256": "ce397d07afd6a07fbf2432ceea513dc5270f091749f9db4253c9830548737269"
+    },
+    "html/gw-1.html": {
+      "url": "https://40k-rules.warhammer-community.com/en",
+      "bytes": 112234,
+      "sha256": "2ec5f1403e24accd3617f32de1208ab78dc898c35ebd497e640162048736d989"
+    },
+    "html/gw-2.html": {
+      "url": "https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/",
+      "bytes": 376205,
+      "sha256": "57545585bd55835fac533f3512d9eb3847ffdb9952f77c5145ff7d067f939ce7"
+    },
+    "html/imperial-agents.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/imperial-agents/",
+      "bytes": 710386,
+      "sha256": "9819d1de5eff7b4f9cfbcc509cb64abf389f7b007dee17599411d491d26a7241"
+    },
+    "html/imperial-knights.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/imperial-knights/",
+      "bytes": 582570,
+      "sha256": "7d01c04290bc676e0cbb7b02d170160e15e63e2bcf495dcf2028c698e0df15c6"
+    },
+    "html/leagues-of-votann.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/leagues-of-votann/",
+      "bytes": 619637,
+      "sha256": "1e2fcea0707baf5aa7d2cc997a4716a174d7cf705242558017eefc3688904023"
+    },
+    "html/mission-deck-2026-27.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/the-rules/mission-deck-2026-27/",
+      "bytes": 503895,
+      "sha256": "2219c51325116d743583004bff49d7153cd71d34d4c242c9171d39e87fa371b6"
+    },
+    "html/necrons.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/necrons/",
+      "bytes": 798699,
+      "sha256": "229e148db83a2200eab33f5f4ee41b9d61f3b32d7dbd41d84a509cecca64ea2b"
+    },
+    "html/orks.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/orks/",
+      "bytes": 575666,
+      "sha256": "59e5904794d412926d3df4d5ce60349d55fcf84fa34ecbfc5184342e8f22975e"
+    },
+    "html/space-marines.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/space-marines/",
+      "bytes": 1448742,
+      "sha256": "37dff14d1ed6376c348fc558e7956b054f209f39510f3b3adafbb526e79c2e76"
+    },
+    "html/t-au-empire.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/t-au-empire/",
+      "bytes": 690755,
+      "sha256": "384d7ae01b5ef7e756d5561a9430fe9c4e996753a33f4f23dc040d53ace23ef6"
+    },
+    "html/thousand-sons.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/thousand-sons/",
+      "bytes": 807786,
+      "sha256": "1973936c89dbc6b3364bb2e5616e9133f43c4cb0f6bf9a0ff67a15e1054cc211"
+    },
+    "html/tyranids.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/tyranids/",
+      "bytes": 786387,
+      "sha256": "6fffc842fe14c770f7997a3bf1b19f68cb818b0c3e05b95a7191b8e54cd1cbd1"
+    },
+    "html/unbound-adversaries.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/unbound-adversaries/",
+      "bytes": 55362,
+      "sha256": "b17f0c9dc56b32592e9b71d80bb51d4c22886c9f85b1839787dc2bbb309f4ef2"
+    },
+    "html/warhammer-doubles.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/the-rules/warhammer-doubles/",
+      "bytes": 512176,
+      "sha256": "cc1530fe7bebe9e13f429c590fde50504a1fb8f76633ee563679e5f058efd01f"
+    },
+    "html/warhammer-event-companion.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/the-rules/warhammer-event-companion/",
+      "bytes": 463729,
+      "sha256": "b8a5c9acaf487975774c19633dc622018bd17ed84b7546f4a1f2ad665df52b86"
+    },
+    "html/warhammer-teams.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/the-rules/warhammer-teams/",
+      "bytes": 479942,
+      "sha256": "fb18d694b447e280d111028744cf3ebaa5d3ed97b514971c48abe3a4f7bcbaa7"
+    },
+    "html/world-eaters.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/factions/world-eaters/",
+      "bytes": 708925,
+      "sha256": "7bdf78fa45ec4c0ead947b6fbbfcf51d9cd8e8593ed54e50b7813dc3bbd8249e"
+    },
+    "pdf/adepta_sororitas-1.5.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_adepta_sororitas-brgttadtnd-o7uqj1145n.pdf",
+      "bytes": 12016410,
+      "sha256": "22e6376a73ae169582bdb5c3654039b6c400a168378fb95b603c2175685865db"
+    },
+    "pdf/adeptus_mechanicus-1.5.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
+      "bytes": 11570128,
+      "sha256": "2e21e61ebbd58953c9e475171c867323d7ef575f74d82de91972ae5977e5da41"
+    },
+    "pdf/aeldari-1.5.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_aeldari-zpmzj7sm3z-unipcf0jh5.pdf",
+      "bytes": 15546745,
+      "sha256": "f58f57058bc5d94542f32113b5139dbc4b213b52054b8499d5d2eb10f8cedcc8"
+    },
+    "pdf/astra_militarum-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_astra_militarum-o8vxvu0qv9-wfeykk95wd.pdf",
+      "bytes": 19447636,
+      "sha256": "a0473a40aeeef9fb9e3cfded07caf12ca9165e2efe75f3be58ef92614ff9c9b6"
+    },
+    "pdf/chaos_daemons-1.3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.pdf",
+      "bytes": 40831505,
+      "sha256": "f260c49b87bb07bc0e11c42aa8dcf6bdfffd5dab9e938742bab011d20a80a834"
+    },
+    "pdf/chaos_knights-1.3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf",
+      "bytes": 12819203,
+      "sha256": "b90dd5ccfd0540b70a9f75270cf8bd3082814e9dbb3555e2a96f3f881cf4e8b1"
+    },
+    "pdf/chaos_space_marines-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf",
+      "bytes": 17731086,
+      "sha256": "5e330ba863fe78be27161f8e5916ac3fae187e64efd377a5f0de6c6009e1ebc0"
+    },
+    "pdf/core.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.pdf",
+      "bytes": 32214071,
+      "sha256": "f6a2443a44627ac5f0ef08407d29aa5ec7e97339998f05bc35f3ae37bf276833"
+    },
+    "pdf/death_guard-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_death_guard-htbogv6ded-qlv3ptlitn.pdf",
+      "bytes": 6404318,
+      "sha256": "c7c86b421ce77e63d128201a3e06f751b306b50a9b5e178f18175b7cc4ddbb4f"
+    },
+    "pdf/doubles.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_doubles_event_companion-x8bakj0hba-chdctfbcoc.pdf",
+      "bytes": 1047920,
+      "sha256": "752d8887a8821e55199cdf80cdf954daeeda450b4b1836bfe989f321293c9f44"
+    },
+    "pdf/drukhari-1.3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_drukhari-mku1rj8bdw-vipevrhlyd.pdf",
+      "bytes": 9066293,
+      "sha256": "eac4a54174ecf4f907affc75f3daf97afc709c9d33c71230fd912a8c554d37aa"
+    },
+    "pdf/emperor_s_children-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf",
+      "bytes": 8755180,
+      "sha256": "9ccfd231bcdc6a3eab6d97a2cd7e25ab23e537da00daebc2c17effb67fa26e9e"
+    },
+    "pdf/event.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer40k_event_companion-nhuujbdwr1-bkjc4crzf4.pdf",
+      "bytes": 19467138,
+      "sha256": "a71bb5889d3b254ce8e76aaee99f0a4fca9b1fe651d5fe8798ad505de135114c"
+    },
+    "pdf/genestealer_cults-1.2.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_genestealer_cults-3kpytoxbg1-lewrrquitj.pdf",
+      "bytes": 6103306,
+      "sha256": "a1b90e6263ba8eeebbf1c78ebd043dc9a929a1c7b9b3766e7cbac3d4bdabcf97"
+    },
+    "pdf/grey_knights-1.3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.pdf",
+      "bytes": 12910656,
+      "sha256": "d3584de55ab768457de87b261fd8f9d963426bad0fe0a1b5a1eed53c4ebff08f"
+    },
+    "pdf/imperial_agents-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_imperial_agents-a078mjjkhs-7aqwf9mpbr.pdf",
+      "bytes": 16143132,
+      "sha256": "bd0f7b9e73336fe21f77afd3fe39f690cf77b7d37b1942d91fe852c83e3cef31"
+    },
+    "pdf/imperial_knights-1.3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf",
+      "bytes": 10969729,
+      "sha256": "de778c6258f50392cf96f9c6eb62fbd798464caee4770742cafe120d184f37c0"
+    },
+    "pdf/leagues_of_votann-1.3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_leagues_of_votann-vz9hxjarxv-jbt8fzanu4.pdf",
+      "bytes": 11950308,
+      "sha256": "86126335744d98eb35fafc30d865153bb1fc53a1525080a714c961e311e72fb3"
+    },
+    "pdf/necrons-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf",
+      "bytes": 16979947,
+      "sha256": "10a954ce0ff3ffe38dca2477284d999348c0ddaca87dd4ebeef7c87e3080d8e4"
+    },
+    "pdf/orks.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_orks-bk9eqvzbeq-rkrvgfwe8b.pdf",
+      "bytes": 16744118,
+      "sha256": "9ba3febf34a2bb03dc3ca22ec9942d9669a19805aca66787764939e72ea92d4b"
+    },
+    "pdf/revisar-025b19139f0d.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_aeldari-r7ubocxyoz-nhd972kesl.pdf",
+      "bytes": 15522911,
+      "sha256": "07cfef8fbf48a3e6be28563b0bbc3151cd173848052a2466029c09f16f8ba20e"
+    },
+    "pdf/revisar-0424c87f5902.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_imperial_knights-uoieohputz-totyd7mvs6.pdf",
+      "bytes": 10927685,
+      "sha256": "45e9a921b807ab677e688adf43f0aaa207165991b6bf9d9039b96a4950fd1ab1"
+    },
+    "pdf/revisar-04390e5278f5.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_tau_empire-avmkx2gg8i-jezqgeb55k.pdf",
+      "bytes": 11432753,
+      "sha256": "da70143aea942aa016f760287bb389f66d10f9e3de3449a2263a0c04f009a6f0"
+    },
+    "pdf/revisar-073c4995aaa5.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_emperor_s_children-srspmclqtm-i8ey7hgk2s.pdf",
+      "bytes": 8748569,
+      "sha256": "1808fabb911f7a3e917ae5f2f12a6a7436ed97e1e5382238566dfd5e4540aa3c"
+    },
+    "pdf/revisar-094c227f2dba.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf",
+      "bytes": 17016449,
+      "sha256": "b8af0df04063acc6e935c8b8c29a2e722367b4b90bf5023e06f441e2b8de8e6f"
+    },
+    "pdf/revisar-0d3e2f9cfa30.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_drukhari-ysf8uw2dyf-mxcaurb7zn.pdf",
+      "bytes": 9020910,
+      "sha256": "e438923611efffea389ec46f37e2f58795440fc8e00e3734480690f9e238391a"
+    },
+    "pdf/revisar-0e8ec12e2e93.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_necrons-eweoek106p-nqomxds3qr.pdf",
+      "bytes": 17179710,
+      "sha256": "be3417eab97f4a3857dfb4a481719e0910ee88ffc169dd718283233e2c4ffcd3"
+    },
+    "pdf/revisar-1185892f3a0a.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_chaos_knights-87ywk2jovh-xk68yzyb18.pdf",
+      "bytes": 12769657,
+      "sha256": "28fd9a69ffe7ec8463199e4b5dfda93b6daf30692008fd5cf28bbec4bbfb8acd"
+    },
+    "pdf/revisar-1201006b6469.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_08-10_warhammer40000_faction_pack_adeptus_titanicus-ovucwiw1o6-jmk9dpdulj.pdf",
+      "bytes": 3488107,
+      "sha256": "9af95716f22fc8475e326708c48827fdb5d50d38c7a75b4bc8310e14d9af3e33"
+    },
+    "pdf/revisar-157d52176235.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_event_companion-pl87i44rzn-a7ieny8i9x.pdf",
+      "bytes": 10665731,
+      "sha256": "1f44d9fa0297f60be6c4367041a65d1a98710c68b221d8c8e22ecd1674e7525e"
+    },
+    "pdf/revisar-1a46f15c0bec.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_chaos_space_marines-vs0xkzuia9-omgej8huqu.pdf",
+      "bytes": 17712735,
+      "sha256": "f3a8d05ed88bad5085d014bf76fad684b60336f92cf75cf3aed30b989a33a495"
+    },
+    "pdf/revisar-1ab3f878dca3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_tyranids-sf6mef6kej-xoe2gbwxu9.pdf",
+      "bytes": 12720779,
+      "sha256": "9aff76158134ed9c60c8c7a70a806d34787ced40820b255900d6afce19dc7c68"
+    },
+    "pdf/revisar-1cd367fe6df6.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_death_guard-lp8dafzobs-shnagjdk5b.pdf",
+      "bytes": 15519054,
+      "sha256": "e86e71d73b333109534d0fa14a3b5141e20731665d7d8f639106f3df380e9b1a"
+    },
+    "pdf/revisar-1ceac47d8ba0.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_adeptus_mechanicus-nnsofctxvp-ed7amkvryu.pdf",
+      "bytes": 11567284,
+      "sha256": "76819664005154632450e45677d609aa3934dee965317f74dfedc26efc3467ab"
+    },
+    "pdf/revisar-1f28e62be15a.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.pdf",
+      "bytes": 10932980,
+      "sha256": "7c8c814350363760acda3c53ba4a01d8c5c5703f8e5e16a7b5911d06d612fa81"
+    },
+    "pdf/revisar-2199c8ae51b4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_10-06_warhammer40000_faction_pack_chaos_daemons-kisvudjypt-uzk9pla0dk.pdf",
+      "bytes": 40821822,
+      "sha256": "6f06517dbc35213103e93c41c34c413010f87868b68bf1570bb175c2645cdc4c"
+    },
+    "pdf/revisar-23afd1d92034.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_astra_militarum-etf9ihpodv-mbqdsa1bfv.pdf",
+      "bytes": 19027709,
+      "sha256": "ca0686dedc7c921970a5efbf779d9d85a7d427cdce252e64c3576899809acecd"
+    },
+    "pdf/revisar-27402b2fc0f8.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_tau_empire-sxhzmfrlud-mpzjzuhupn.pdf",
+      "bytes": 11430907,
+      "sha256": "143cf421a68cd067b376cd8b8d04c92301af9f4eb5a1d6717aba6d22940f5b9c"
+    },
+    "pdf/revisar-28024807fd90.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_10-06_warhammer40000_faction_pack_emperor_s_children-fffbpc3gn0-mesp5k6khu.pdf",
+      "bytes": 8749167,
+      "sha256": "2b59fff06a1e5f3164155d3ceea0f773d565eaf85e6c5807b36b7d497d0307a3"
+    },
+    "pdf/revisar-2bd04e4f00e6.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_chaos_daemons-lycqqrymwe-qogh4b5yly.pdf",
+      "bytes": 40221706,
+      "sha256": "818f7ef144691b9eef6b3c5b5d0a39793690af5a958037b7055215e6675e6a2c"
+    },
+    "pdf/revisar-2ee1a08578b1.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-10_warhammer40000_faction_pack_grey_knights-zqnts28ptt-zsxdvbmvik.pdf",
+      "bytes": 11897803,
+      "sha256": "9eb8bba7e23d0fc09d084a1887dbf67ec6883b4cf36e4b3276926fa48c8f3c96"
+    },
+    "pdf/revisar-3788fee1d70f.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_world_eaters-5g8k1b5jg0-3ttsio6riy.pdf",
+      "bytes": 4011906,
+      "sha256": "42d9344798c0f359f2a3fb8338d7a0adf9ad0a12751450a929b64045eff8b239"
+    },
+    "pdf/revisar-3b54238eb22f.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_aeldari-glkjirbhiw-9udkry7xbr.pdf",
+      "bytes": 6216106,
+      "sha256": "48cf09f605dc29b42555d5800c239879c1fc590f85a6a45b0a1f14739b03f0a9"
+    },
+    "pdf/revisar-3cd0b05b992a.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_genestealer_cults-vmkwgeydbr-sh7picbeqo.pdf",
+      "bytes": 6080503,
+      "sha256": "045ee9f53f7b1e018e3fc06c5932cb8e1d9c308ea2e0c298a703c3ea5745d769"
+    },
+    "pdf/revisar-3d3b7e400554.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_tau_empire-hdrq4u64wm-xopcvjvqfu.pdf",
+      "bytes": 11430746,
+      "sha256": "32b985646baa02a3b505ff3404e91d374a5f53c1d3b8000d7166ca94d1b52675"
+    },
+    "pdf/revisar-3d9c5a1a7120.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_adepta_sororitas-kby0nywexj-dg7kvr3iiy.pdf",
+      "bytes": 12010313,
+      "sha256": "8137e43a7efdc516a5ebc1655ec232551252d711dfaf4e95260332179c60f729"
+    },
+    "pdf/revisar-400da36dd5e9.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_world_eaters-1don2dzeun-zxlbftajex.pdf",
+      "bytes": 7263202,
+      "sha256": "abd100932cdc71db562b33db1ce0924f3b9336fa18b7a458a9240be02cb754dd"
+    },
+    "pdf/revisar-4162d59e0d8f.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-10_warhammer40000_faction_pack_genestealer_cults-qytbcd1u66-tch87rzd76.pdf",
+      "bytes": 4330121,
+      "sha256": "69ca2b620f4c25de99c4d993a32ef47d770e1eb6a7dfb04e4c89bbb071b64967"
+    },
+    "pdf/revisar-4657ec187e27.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_adeptus_mechanicus-d1ubc1apog-mpt3r8xzy4.pdf",
+      "bytes": 11569925,
+      "sha256": "fc8d366b0615cde750e01924277d4a42b680639b1bf96e3823e7fcce11241345"
+    },
+    "pdf/revisar-4afb7f749dbd.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_10-06_warhammer40000_faction_pack_chaos_knights-nd97dcwfqa-6prdhhde6p.pdf",
+      "bytes": 12755840,
+      "sha256": "08f011a00fc6af66134c100e075376c9b01453b1f14226111a0eed8af4f92b1e"
+    },
+    "pdf/revisar-4e6b28b9166e.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_10-06_warhammer40000_faction_pack_death_guard-dgm6djcpoa-iiqvmsh0op.pdf",
+      "bytes": 6383020,
+      "sha256": "5430fe8d89047644aab0102d0265783db725655c4535ad6600c3925f2cf32885"
+    },
+    "pdf/revisar-52309bef3e58.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_chaos_knights-fkn0neaf5f-yfjckxxmkj.pdf",
+      "bytes": 10104999,
+      "sha256": "9a30eedc7cca9f72499f73c5c66381246199c6d232a3d6de58616a1f5297e4fe"
+    },
+    "pdf/revisar-5447e644cb02.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_imperia_knights-0at8boavnz-vxe5grd7zi.pdf",
+      "bytes": 10936586,
+      "sha256": "94e99e7bb0d438431a8d405e6fe835047546935eb1a68b80ed9a1fb1debb8f87"
+    },
+    "pdf/revisar-54b7f6a46ad6.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_adeptus_mechanicus-4dczibqdew-ebqqmotlpe.pdf",
+      "bytes": 11545405,
+      "sha256": "7f01dd2ce7e35c762b0ab625ade779022275574cf2d01ee46ee16b2f5582341c"
+    },
+    "pdf/revisar-54db4b9895c0.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_10-06_warhammer40000_faction_pack_world_eaters-az7rivdn6x-d9rvbncqvt.pdf",
+      "bytes": 4012084,
+      "sha256": "c773ef3a9c73ab354a18bd9b0c1e9a190ee89c9155a1e2bba52286fa6e39be30"
+    },
+    "pdf/revisar-58886cadbc95.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_08-06_warhammer40000_faction_pack_grey_knights-geqfqwt3wh-g2fikyrqup.pdf",
+      "bytes": 12897380,
+      "sha256": "3f5436dd0507ab03bf568b505da509dd4096250ebc60466f95618561a344e923"
+    },
+    "pdf/revisar-5a3cfe8e7e8d.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_06-05_wh40k_faction_pack_chaos_space_marines-ntn8woe3um-4rvlantroc.pdf",
+      "bytes": 14081527,
+      "sha256": "a4935ca0c58009faa800270fc4359da3f3f98a32ea9291910a6996ad322e1cc6"
+    },
+    "pdf/revisar-5d0aca88e6dd.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_death_guard-333phejcfc-tvefnstlub.pdf",
+      "bytes": 6385035,
+      "sha256": "39be9facb97aa6c467544ff6a01d32c4a17e24baaae07a79d49331b854c8fb8f"
+    },
+    "pdf/revisar-5fdbda244c7f.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_grey_knights-dlzvusufhy-uialb3pko4.pdf",
+      "bytes": 12906151,
+      "sha256": "8df7b54292988edb5ef5a83260dd4c054f658f06ba7cacc2467e3f558a1dd797"
+    },
+    "pdf/revisar-6067c4a156b7.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_06-05_wh40k_faction_pack_astra_militarum-kxlmmwpxfk-kauuyhnusx.pdf",
+      "bytes": 16935944,
+      "sha256": "69886bca9b1d8611694f8e658f9373d795ef29e91cb2de3da12071cee400c93f"
+    },
+    "pdf/revisar-60ac94fae6d7.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-02_warhammer_40000_faction_pack_astra_militarum-xrrzknaxfo-cig0l0cgh3.pdf",
+      "bytes": 17436346,
+      "sha256": "39aa29c10d4493de97e93fcfc02bfc107b88fe6ca04e73d493c1897c2e459269"
+    },
+    "pdf/revisar-665b9d3601d4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_chaos-space-marines-nunztu9xce-6m9obpn0zn.pdf",
+      "bytes": 13900704,
+      "sha256": "61c3cfeaad62c021eb8a3e1a918cb33a047f36eaa14e2b8c79e60f9928c78d1a"
+    },
+    "pdf/revisar-67277f8e5cc9.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_thousand_sons-zha93omuus-lqi5vkrcpq.pdf",
+      "bytes": 18361141,
+      "sha256": "886bc73de0af878511bd0de2023010ec1a1e424f83ee439c095e2a7e5968eccf"
+    },
+    "pdf/revisar-685649c20583.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_astra_militarum-o51zhqvsvy-wdobxbf6t0.pdf",
+      "bytes": 19424308,
+      "sha256": "b8fccdf9cfcd37dc538a1f49d84871e6b184e01c54e9fa83bef8372aa6190601"
+    },
+    "pdf/revisar-6a9500ee83d3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_chaos_space_marines-att4ehoaum-8mmiunajyf.pdf",
+      "bytes": 17716204,
+      "sha256": "407dd6f175a7c27e0cb20bc95f68675ab0f9250883f08660cd2f16ef6d9f4998"
+    },
+    "pdf/revisar-6c0febd41170.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_06-05_wh40k_faction_pack_tyranids-umv1mexlbs-bf4benobjd.pdf",
+      "bytes": 12867313,
+      "sha256": "d00010d6d37793552c0b9d4ace5e37d42900a71370a39520c387079317d42090"
+    },
+    "pdf/revisar-6fb33b1d69be.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-02_warhammer_40000_faction_pack_adepta_sororitas-qsfjrcbqnt-eaa1ivx3ml.pdf",
+      "bytes": 11154557,
+      "sha256": "35c6289e34a31e781af81c3079583980da93cba8ee9816a32a29a7cd856c1e7f"
+    },
+    "pdf/revisar-712adc499105.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_genestealer_cults-ee2tg004ty-lfbh6g1gr7.pdf",
+      "bytes": 6079913,
+      "sha256": "3a6060942f8862409d4f2d0d422b8f25c29ccd900a4b79ce3964c20a8fc40637"
+    },
+    "pdf/revisar-73d21a392802.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_death_guard-etfwxynh2n-uxtkih85rs.pdf",
+      "bytes": 6386315,
+      "sha256": "3b446db7d7dc48fc19ee61b263ec672a88c129b61ca8cd0dfa644414a1fef7c6"
+    },
+    "pdf/revisar-76f0aaab06f0.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_imperia_agents-fttx9vrxuj-jug1nycmjn.pdf",
+      "bytes": 16555705,
+      "sha256": "bd8486b44d14c4e409bd1d9e1676cd7732ce73c251b3d484c75df8ce35810bd7"
+    },
+    "pdf/revisar-8a760b796891.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_leagues-of-votann-kpfosalfyb-sbqk309w4w.pdf",
+      "bytes": 11933181,
+      "sha256": "dd29a4633ada948536c7e3b2b3da7e8237e65fcb4bde3291d6f084a3b4d8e4cd"
+    },
+    "pdf/revisar-8e32e75921f9.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-02_warhammer_40000_faction_pack_chaos_daemons-xjdr0v2gia-pegn6mif0x.pdf",
+      "bytes": 39171960,
+      "sha256": "0da3434d5a2340d82e9ca56fbe0bc96d4c1f5284a154c8c6e3a24d57493c70ed"
+    },
+    "pdf/revisar-9012e9578c17.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_adepta_sororitas-ktlklgb0t5-knvswx9kyw.pdf",
+      "bytes": 5819917,
+      "sha256": "7cbcc25461d0ac00b0ae1ad33923845abf6ed3d86637b4833c150ad11df77c67"
+    },
+    "pdf/revisar-94ce377fb1fa.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_04-03_warhammer40000_faction_pack_necrons-oit9xyrlza-eqprrhthph.pdf",
+      "bytes": 17820140,
+      "sha256": "6b565ae3be19bf552e01db5be67d9d30e2d3742262afddcdde4e97b5956c0373"
+    },
+    "pdf/revisar-9508b8668b14.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_adeptus_titanicus-w2uqxtzclf-9hqf20r3dc.pdf",
+      "bytes": 6578917,
+      "sha256": "94924bf4cdc69f750d40dc79b46aba0f8f8fa482cdf77cd52ff1e49fc38d4951"
+    },
+    "pdf/revisar-9917bb0d347b.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_drukhari-8cbmbcz0ai-0bz2psrjty.pdf",
+      "bytes": 9024862,
+      "sha256": "3d18b27aab405836805470ca121d095f8c821f3d5e45dd102b278807e60944b3"
+    },
+    "pdf/revisar-9b9da0665cca.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-06_warhammer40000_faction_pack_imperial_agents-qhp2xzepry-gapdknla3x.pdf",
+      "bytes": 16552296,
+      "sha256": "219fb2a4973b0a6ff393f13544adb4ccb7bae81bc4cbd6138ebd3179661b5fee"
+    },
+    "pdf/revisar-9f92052bfff8.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_faction_pack_leagues_of_votann-os3nsdjlao-buac8a7pzn.pdf",
+      "bytes": 11936664,
+      "sha256": "f8f9e645c196dc9b0041064754eacb5e17ae3890d15d35dd9470b2d2763461fb"
+    },
+    "pdf/revisar-a2c8d47f12f4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_10-06_warhammer40000_faction_pack_chaos_space_marines-h16lkqvvnq-bcejav0qap.pdf",
+      "bytes": 17715894,
+      "sha256": "4065d5349c1417e9083474f3e35a006ae0fb8d4d3515f261a1c3f10a00902bcd"
+    },
+    "pdf/revisar-abb844ca976a.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_adepta_sororitas-kbko8lsd8p-ptxieipyp8.pdf",
+      "bytes": 12013685,
+      "sha256": "bdf10b0744b26d6353270419d04c34bc43db5273d1845ab18f8383f03734ea3b"
+    },
+    "pdf/revisar-ae27e7e6dbf5.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_imperial_agents-5bv5lemlti-phvkqckp17.pdf",
+      "bytes": 16139756,
+      "sha256": "20c3e1c3f64bf34c875a3f98ae38046c203cbd5fd755ff3381562d24d6446b29"
+    },
+    "pdf/revisar-af41be69a282.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_orks-5uazfdv6ks-70hwghaajr.pdf",
+      "bytes": 15521723,
+      "sha256": "baa180fa08bded7c43b4b5b64d686ab1c618f138175da5ec6d903aecb5ff240d"
+    },
+    "pdf/revisar-b33d05fe1451.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40000_faction_pack_tyranids-rz5ydhbpyi-a1yqdtcqcm.pdf",
+      "bytes": 17014617,
+      "sha256": "bbb2b1f9167c8421d13cfb87fc46df778d59b7e9803d5d8f812060424fa9c79a"
+    },
+    "pdf/revisar-b435e39e6cd3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_tyranids-kbkk66qiwc-nh0khbkupv.pdf",
+      "bytes": 17016648,
+      "sha256": "d7531867ba2c0939c098dbd247e459e611b206fe009c1ba031c896bcbc541663"
+    },
+    "pdf/revisar-b5b3abf2d980.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40000_faction_pack_astra_militarum-y4301esy7a-bsy7fkb1gw.pdf",
+      "bytes": 19425229,
+      "sha256": "0746e92260f17d00fa6dfd0471d65f7d0736a0419e4a6482814db9b8d4cb20ac"
+    },
+    "pdf/revisar-b5f3aeb8c77c.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_05-08_wh40k_faction_pack_aeldari-y4r6i0ikpx-gn6f89ibpz.pdf",
+      "bytes": 15521485,
+      "sha256": "3a89f7058e3cbe242c3244e0396837c97cd02e8b0723de9cb3888e62d0780044"
+    },
+    "pdf/revisar-b88c534583d0.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_thousand_sons-g5bgk0rgrv-wce6qeshza.pdf",
+      "bytes": 13823203,
+      "sha256": "2327fd700212b961e69eaa7f094cf58c0c1b323a2611ffe08894db3c2e212d86"
+    },
+    "pdf/revisar-baaff8f408d4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_10-06_warhammer40000_faction_pack_thousand_sons-qxnr1lbasx-i6ee7zitrl.pdf",
+      "bytes": 18356824,
+      "sha256": "b6d2f04a1fda50200f779ee56ff9b977284f9945beceefa2910084b321da7984"
+    },
+    "pdf/revisar-bccaa3546a0d.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_aeldari-seqmcs1mu0-g8gzewikcm.pdf",
+      "bytes": 15522415,
+      "sha256": "ca54d5039e6466c239e56a334e02fb14da4e7ce8113ba5a3335ddfad5a1c6ca2"
+    },
+    "pdf/revisar-bd4f496abdd1.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_adeptus_mechanicus-nh181csxvf-e4ye5z23jl.pdf",
+      "bytes": 10282504,
+      "sha256": "4a18e1bbfbb1091f4c74b3823dd06cec85d83267d1bb151ba8a9f6a245ba2f30"
+    },
+    "pdf/revisar-bf870ef60dc5.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_aeldari-qe1ykopo7h-blfkukhecc.pdf",
+      "bytes": 12517567,
+      "sha256": "2a1954801042948256c002095937be88c9d334994f0b01d7a63510c94d39fe1d"
+    },
+    "pdf/revisar-bfb0012cf248.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_emperors_children-s7cvl3p8e4-ddwa1akamk.pdf",
+      "bytes": 8748445,
+      "sha256": "50f456e9f4a20889450093a9e6627aa1c1ed0af66efbc29c583c46d910295ca7"
+    },
+    "pdf/revisar-bff7a8fe8941.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_adepta_sororitas-zs0bbbnpdp-ey2x8mavkr.pdf",
+      "bytes": 12014145,
+      "sha256": "3bafe610941e2d802ff7c491d1d60966dab5b644852590b805fd85651a798dac"
+    },
+    "pdf/revisar-c100ea8e3aa3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_imperial_knights-ghqb5ptegp-nn5zi5y301.pdf",
+      "bytes": 9393086,
+      "sha256": "4b800bc1994d78772d086ae7b4815a56b8a5f25403a2da04982c559046e8b000"
+    },
+    "pdf/revisar-c3fa8af76a60.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_thousand_sons-h1ysumgym3-kyfwf7cjpt.pdf",
+      "bytes": 18367917,
+      "sha256": "11a5ebb01ef17c79caaff54bcff80cbc7fa72040a5e15a1790e4a61754853e31"
+    },
+    "pdf/revisar-cf92f9cab00c.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_orks-ggcht2iwrd-x41aivbtcv.pdf",
+      "bytes": 16741373,
+      "sha256": "9966c75396f08c4a0d7e31f100a9fab3cd9962d8be15d2f12b08cadcc9027109"
+    },
+    "pdf/revisar-d54728b8a29e.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_necrons-k3e43twijn-hgmq2u3w1j.pdf",
+      "bytes": 17180237,
+      "sha256": "ac2a485597df4c888d642c23f7d58350a92e2d799f04d9b7871309aebe93278e"
+    },
+    "pdf/revisar-d6ac6a2e03c7.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_tau_empire-ng7qzitz2j-rpmg3pbwhk.pdf",
+      "bytes": 13410725,
+      "sha256": "2734797a7e3f3e03d219c661af45d9c68adbf25a2cbf63eaea2590cdffd307b9"
+    },
+    "pdf/revisar-d8d6088cc798.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_emperors_children-ehx6dskmke-uque7oypup.pdf",
+      "bytes": 6806028,
+      "sha256": "a0539f16f4ff20e4fa62fd2e7921c439580f021438a5dfb918e435080b6bde4f"
+    },
+    "pdf/revisar-e130b4db67da.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_necrons-qodfthk7tt-bzeqy07okc.pdf",
+      "bytes": 6340985,
+      "sha256": "34c6c6ddaecdfd027986c3856bd924f04eaeecd937b0d91ec0f2893ab9c9f240"
+    },
+    "pdf/revisar-eaa1fbe52829.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_world_eaters-5cgvc5tjcb-nipfvwkpo5.pdf",
+      "bytes": 4013406,
+      "sha256": "e991bc0fea80059f38e2cc0d4c6f4d38e642a8fef93ee2c3da18d6c581399ea6"
+    },
+    "pdf/revisar-eee42c10aa05.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_orks-agh9kwrtno-0xarrl5fjj.pdf",
+      "bytes": 15871001,
+      "sha256": "2c15bcd7dde77ad2e3656175410516135f52d6874577e27769d76394f763f7d1"
+    },
+    "pdf/revisar-efb94a5ab5fb.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_leagues_of_votann-awex3qmdiz-clwoaoyyos.pdf",
+      "bytes": 11933140,
+      "sha256": "82f19ac07e96a28374cc042b1afdcbe99b7c96fb32d33bce03c872d00a80c2de"
+    },
+    "pdf/revisar-efe4cb7cae3b.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_12-11_wh40k_faction_pack_imperial_agents-knrarjdsgi-w9pj7gfqly.pdf",
+      "bytes": 18287001,
+      "sha256": "0b0b19e22b5dc04390dbeea9df0501a74d5421c3e2917dc65796f98fc45004c3"
+    },
+    "pdf/revisar-f215a7e47c22.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_adeptus-mechanicus-g0jwiuyz3x-f5itnst9j9.pdf",
+      "bytes": 11574174,
+      "sha256": "35908c5bfa7bd6428936b00f48ca0c4b666ac14575cdf38341180c23650d0149"
+    },
+    "pdf/revisar-f62d097f18f1.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_event_companion-rdwnqprl4c-nj8oqogadv.pdf",
+      "bytes": 10660838,
+      "sha256": "187253a9b6ea377f5e44d1148454bd042b165b03bb5c45c51a5880762bf56dc2"
+    },
+    "pdf/revisar-f6415e31f442.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_faction_pack_chaos_knights-mdwarnukhh-irpnxydqyr.pdf",
+      "bytes": 12769298,
+      "sha256": "166dda4a083c0e8d93e1e9a59f288e18b766eaedda3f83e56027818323ca2337"
+    },
+    "pdf/revisar-f7ce7f289d4f.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_drukhari-p7mpvgnmnn-clii96hzh6.pdf",
+      "bytes": 9025431,
+      "sha256": "ab3baea55fa6e7b932a3f940a860b9c30348593615f5098c705de0bdaefddd50"
+    },
+    "pdf/revisar-faa3f96ded5f.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-06_warhammer40000_faction_pack_tyranids-avhhzmcte8-j0kseag7td.pdf",
+      "bytes": 17011355,
+      "sha256": "de2105f97171812369288cb5d5da3da9730f47dc7daa67aa06b1ebc771ad6c36"
+    },
+    "pdf/revisar-fbe8a0f35f9a.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_11-02_warhammer_40000_faction_pack_aeldari-tmtx4nmkgp-ksodwfy7uo.pdf",
+      "bytes": 10977262,
+      "sha256": "c0a13309d4eef3794dbccdb4e401919c061bdb8127d7254bd7634dfac4d9be4b"
+    },
+    "pdf/revisar-fea383f0973b.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_01-04_wh40k_faction_pack_leagues_of_votann-bnjtiibaxz-yexor54fbk.pdf",
+      "bytes": 9590898,
+      "sha256": "5ff81ac9468d334aa3696f3f0e90a0324a7420a0f3139045ddf1bda5ce9b0755"
+    },
+    "pdf/tau_empire-1.3.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tau_empire-5nj5glatuz-4sghjd4hlq.pdf",
+      "bytes": 11438969,
+      "sha256": "ebb80b6905b47eefd97f3e42bfd8017c0f538e376cfab994b0a06db8625f23df"
+    },
+    "pdf/teams.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40,000_teams_event_companion-7ow8c92xdm-dyf3i4qpst.pdf",
+      "bytes": 1718235,
+      "sha256": "1f50d642dd6bd55cfd461ef00d06e34dea0101bc9d48851e20400d63769e11ba"
+    },
+    "pdf/thousand_sons-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf",
+      "bytes": 18373164,
+      "sha256": "64ae5d8f3510d33950331034813a71480145a38851a05104990b32c69719543a"
+    },
+    "pdf/titans.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_22-07_warhammer_40%2C000_faction_pack_adeptus_titanicus-pkhrobh6xn-nmtoszeaxw.pdf",
+      "bytes": 6589072,
+      "sha256": "8622ee4dea768cf14823b950376b3e4be5102826dcc27bb821c9dcf5a35a9b3b"
+    },
+    "pdf/tyranids-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
+      "bytes": 17050243,
+      "sha256": "2ff9fa6603498b185be7d4ce48d4a527d28a6ac97c538ca7c677bdf444d9ba9a"
+    },
+    "pdf/universal.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_wh40k_core&key_universal_rules_updates-lu3grocned-rphh78bl6k.pdf",
+      "bytes": 935104,
+      "sha256": "e9368c75bf4c9040fa978e7f792080e71d140997def77182dd41e71959185a72"
+    },
+    "pdf/world_eaters-1.4.pdf": {
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf",
+      "bytes": 4025159,
+      "sha256": "1903ee25e8011316fd569d4d30b7f031db1325d555ae6f91ddebbe4e8e95b8ed"
+    },
+    "wah/Export.xlsx": {
+      "url": "https://wahapedia.ru/wh40k11ed/Export%20Data%20Specs.xlsx?v=20260817b",
+      "bytes": 19901,
+      "sha256": "df354091366bc730998e85bc70cf0ae4481e2497650548d625838243b9132d11"
+    },
+    "wah/export.html": {
+      "url": "https://wahapedia.ru/wh40k11ed/the-rules/data-export/",
+      "bytes": 62344,
+      "sha256": "a837b23a7e94f926be867be9e966f37c2ef48b431349a72b0b1df00f05ae91c8"
+    }
+  },
+  "tabelas": {
+    "Abilities": 121,
+    "Datasheets": 1488,
+    "Datasheets_abilities": 6483,
+    "Datasheets_detachment_abilities": 8748,
+    "Datasheets_enhancements": 7456,
+    "Datasheets_keywords": 12263,
+    "Datasheets_leader": 1259,
+    "Datasheets_models": 1657,
+    "Datasheets_models_cost": 5443,
+    "Datasheets_options": 2297,
+    "Datasheets_stratagems": 54914,
+    "Datasheets_unit_composition": 1900,
+    "Datasheets_wargear": 7564,
+    "Detachment_abilities": 328,
+    "Detachments": 315,
+    "Detachments_chapter_dp": 0,
+    "Enhancements": 934,
+    "Enhancements_wargear": 8,
+    "Factions": 25,
+    "Last_update": 1,
+    "Source": 71,
+    "Stratagems": 1513
+  },
+  "pendencias": {}
+}
