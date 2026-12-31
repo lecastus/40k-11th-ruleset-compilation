@@ -7,16 +7,32 @@ on:
       - '*.py'
       - 'fontes.json'
 permissions:
-  contents: read
+  contents: write
 jobs:
   conferir:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
+      - name: Preparar extração dos PDFs
+        run: command -v pdftotext || (sudo apt-get update -q && sudo apt-get install -y poppler-utils)
       - name: Validar o importador e a exportação da 11ª
         run: |
           python3 -m unittest discover -v
           python3 -u wh40k.py atualizar
+          python3 wh40k.py verificar
+          python3 wh40k.py ficha 'Hearthkyn Warriors' > /dev/null
+          python3 wh40k.py buscar 'Reanimation Protocols' > /dev/null
+          python3 wh40k.py faccao 'LoV' > /dev/null
+          python3 wh40k.py catalogar
+      - name: Guardar somente o índice de nomes e fontes
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- indice
+          if ! git diff --cached --quiet; then
+            git commit -m 'Atualizar o índice de fichas e o manifesto das fontes'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

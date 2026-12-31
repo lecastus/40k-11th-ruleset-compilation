@@ -24,3 +24,9 @@ class Integrity(unittest.TestCase):
         self.assertEqual(24, len(set(w.CONF['factions'])))
         for url in list(w.CONF['pdfs'].values()) + w.CONF['gw'] + [w.CONF['export'], w.CONF['spec']]:
             w.allowed(url)
+
+    def test_multiple_lines(self):
+        cols, rows = w.parse(b'id|text|x|\r\n001|abc\ndef|z|\r\n', 'Exemplo')
+        self.assertEqual(rows,[['001', 'abc\ndef', 'z']])
+        with self.assertRaises(ValueError):
+            w.parse(b'id|text|x|\n001|abc|','Exemplo')
