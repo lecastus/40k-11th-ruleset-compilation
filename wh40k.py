@@ -359,7 +359,9 @@ def search(db, term, limit, source):
     found = 0
     for table,cols in [('trechos','fonte,pos,corpo'),('registros','tabela,linha,dados')]:
         src = cols.split(',')[0]
-        sql = f"""SELECT {cols} FROM {table} WHERE instr(busca,?) AND instr(lower({src}),?)
+        # A pasta revisar contém PDFs antigos e candidatos sem vigência confirmada.
+        archive = "" if "revisar" in source.lower() else f" AND {src} NOT LIKE 'gw-revisar-%'"
+        sql = f"""SELECT {cols} FROM {table} WHERE instr(busca,?) AND instr(lower({src}),?){archive}
                    ORDER BY CASE WHEN {src} LIKE 'gw-%' THEN 0 ELSE 1 END, length(busca) LIMIT ?"""
         for key, n, body in db.execute(sql,(query,source.lower(),limit)):
             found += 1

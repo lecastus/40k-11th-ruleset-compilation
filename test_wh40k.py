@@ -50,3 +50,18 @@ class Integrity(unittest.TestCase):
             self.assertIn('Book | 11', (folder/'indice/f.md').read_text('utf8'))
             self.assertNotIn('Texto narrativo privado', (folder/'indice/f.md').read_text('utf8'))
             db.close()
+
+    def test_archive_excluded(self):
+        import contextlib
+        db = w.sqlite3.connect(':memory:')
+        db.executescript("""
+            CREATE TABLE registros(tabela,linha,dados,busca);
+            CREATE TABLE trechos(fonte,pos,corpo,busca);
+            INSERT INTO trechos VALUES('gw-revisar-teste',1,'Antigo','antigo');
+        """)
+        with self.assertRaises(ValueError):
+            w.search(db,'antigo',1,'')
+        with contextlib.redirect_stdout(w.io.StringIO()) as out:
+            w.search(db,'antigo',1,'revisar')
+        self.assertIn('gw-revisar-teste',out.getvalue())
+        db.close()

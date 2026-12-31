@@ -8,6 +8,7 @@ Referência pessoal em português para **matched play**, com termos em inglês p
 | Ver como pontuar e preparar a partida | [Mission Deck 2026–27 e Event Companion](docs/matched-play.md) |
 | Conhecer um exército | [Perfis das facções e capítulos](docs/faccoes.md) |
 | Encontrar uma unidade | [Catálogo navegável por facção](indice/README.md) |
+| Distinguir Legends, referências da 10ª e fichas virtuais | [Auditoria da primeira coleta](docs/auditoria.md) |
 | Identificar a fonte e a última coleta | [Manifesto](indice/fontes.json) · [fontes iniciais](fontes.json) |
 | Baixar a base completa para consulta pessoal | [Atualização e dicionário de dados](docs/atualizacao.md) |
 | Orientar o agente do projeto | [Mapa AGENTS.md](AGENTS.md) · [consulta](.agents/skills/warhammer-40k-11/SKILL.md) · [atualização](.agents/skills/atualizar-warhammer-40k/SKILL.md) |

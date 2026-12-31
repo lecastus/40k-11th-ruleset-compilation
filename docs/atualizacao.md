@@ -16,7 +16,7 @@ python wh40k.py buscar "Reanimation Protocols" --fonte necron --limite 6
 python wh40k.py catalogar
 ```
 
-Depois da primeira captura, `ficha`, `faccao`, `buscar`, `verificar` e `reindexar` funcionam offline. Prefira os termos originais em inglês. Para homônimos ou variantes, consulte a sigla da facção e repita `ficha` com o ID, preservando zeros iniciais.
+Depois da primeira captura, `ficha`, `faccao`, `buscar`, `verificar` e `reindexar` funcionam offline. Prefira os termos originais em inglês. Os PDFs adicionais ainda sem classificação ficam fora da busca padrão. Para examinar esse histórico, inclua explicitamente `--fonte revisar`. Para homônimos ou variantes, consulte a sigla da facção e repita `ficha` com o ID, preservando zeros iniciais.
 
 ## O que o programa confere
 

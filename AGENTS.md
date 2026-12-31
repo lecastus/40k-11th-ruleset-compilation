@@ -13,6 +13,7 @@ Leia a [skill do projeto](.agents/skills/warhammer-40k-11/SKILL.md). Antes de af
 | Missão e torneio | [docs/matched-play.md](docs/matched-play.md) | Diferencie Mission Deck 2026–27 de Event Companion. Confira layouts, janelas de pontuação, ações e CP. |
 | Regras de exército | [docs/faccoes.md](docs/faccoes.md) | 24 perfis, 11 capítulos, indicação de unidades e categoria Unbound Adversaries. |
 | Unidade ou capítulo | [indice/README.md](indice/README.md) | Abra o arquivo da sigla, por exemplo [LoV](indice/LoV.md). Consulte ID, nome, obra, edição de origem, indicador virtual e link. O campo legend do CSV é narrativo. Confira Legends na fonte e no regulamento. |
+| Edição e Legends | [docs/auditoria.md](docs/auditoria.md) | Separe a edição da obra, a edição da página, Legends e os casos sem fonte. Não use resultados de gw-revisar- como regra vigente sem confirmar. |
 | Fontes iniciais | [fontes.json](fontes.json) | Endereços GW, exportação, páginas de facção e PDFs conhecidos. É uma lista de partida. |
 | O que foi efetivamente coletado | [indice/fontes.json](indice/fontes.json) | URLs e hashes, quantidade por tabela e falhas da execução. Data da coleta difere de publicação e vigência. |
 | Importar e auditar | [docs/atualizacao.md](docs/atualizacao.md) | Rotina, verificações e recuperação. Atalho para Windows em [Atualizar-40k.cmd](Atualizar-40k.cmd). Implementação em [wh40k.py](wh40k.py), testes em [test_wh40k.py](test_wh40k.py) e [workflow](.github/workflows/verificar.yml). |
