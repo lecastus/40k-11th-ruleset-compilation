@@ -1,0 +1,49 @@
+name: Verificar o catálogo de 40k
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verificar.yml'
+      - '*.cjs'
+      - 'fontes.json'
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Testar o importador sem rede
+        if: hashFiles('teste.cjs') != ''
+        run: node teste.cjs
+      - name: Verificar a especificação pública do Wahapedia
+        run: |
+          python3 - <<'PY'
+          import io, re, urllib.request, zipfile
+          from urllib.parse import urljoin
+          from xml.etree import ElementTree as ET
+          base = 'https://wahapedia.ru/wh40k11ed/'
+          def read(url):
+              with urllib.request.urlopen(url,timeout=40) as r:
+                  print(r.status, r.headers.get('Content-Type'))
+                  return r.read()
+          page = read(base+'the-rules/data-export/').decode('utf8')
+          url = urljoin(base+'the-rules/data-export/',re.search(r"""href=["']([^"']+\.xlsx[^"']*)""",page,re.I)[1].replace(" ","%20"))
+          assert url.startswith(base), 'Verificar endereço da planilha'
+          with zipfile.ZipFile(io.BytesIO(read(url))) as z:
+              for name in z.namelist():
+                  if name.endswith('.rels'):
+                      for link in ET.fromstring(z.read(name)):
+                          target=link.get('Target','')
+                          if '.csv' in target: print(target)
+          PY
+      - name: Verificar a importação e as consultas locais
+        if: hashFiles('wh40k.cjs') != ''
+        run: |
+          node wh40k.cjs atualizar
+          node wh40k.cjs verificar
+          node wh40k.cjs ficha "Hearthkyn Warriors" > /dev/null
+          node wh40k.cjs buscar "Reanimation Protocols" > /dev/null
