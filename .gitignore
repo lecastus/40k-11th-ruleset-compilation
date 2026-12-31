@@ -1,0 +1,14 @@
+# Acervo pessoal e cópias locais de fontes de terceiros
+/acervo-11/
+/tmp/
+*.pdf
+*.csv
+*.xlsx
+*.sqlite*
+*.zip
+*.html
+*.log
+__pycache__/
+*.pyc
+.venv/
+.env
