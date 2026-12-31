@@ -168,7 +168,9 @@ Leitura de 31/12/2026 para matched play. Cada perfil separa a regra central de u
 
 **Prioritised Efficiency.** Comece em Hostile Acquisition, com repetições de avanço e carga e bônus de acerto contra inimigos sobre objetivos. Ganhe Yield Points por controle no fim de cada Comando. No fim do seu, após receber, 7 ou mais ativa Fortify Takeover. Abaixo disso, Hostile Acquisition.
 
-**Na mesa com Hearthkyn Warriors.** Os Warriors podem manter o controle ao sair, sob as condições da ficha. Em Fortify, procure disparar a partir de objetivos controlados e confira a defesa de não veículos contra S maior que T. Gastar YP depois não muda o estado imediatamente. Mercenary Oathband tem exceção própria.
+**Na mesa com Hearthkyn Warriors.** Os Warriors podem manter o controle ao sair, sob as condições da ficha. Em Fortify, procure disparar a partir de objetivos controlados e confira a defesa de não veículos contra S maior que T. Gastar YP depois, por si só, não muda o estado imediatamente. Mercenary Oathband tem regra própria de troca por 3 YP.
+
+**Exemplo de interação.** Você terminou o Comando com 7 YP e está em Fortify Takeover. Gastar 1 YP normalmente deixa seu saldo em 6, mas não muda imediatamente o benefício. Em Persecution Prospect, Adaptable Avarice é uma exceção expressa. Se o estratagema for usado legalmente no começo de uma fase e o saldo ficar em 6 ou menos, a troca para Hostile Acquisition vale até o começo do seu próximo turno. Confira o destacamento antes de responder.
 
 [Unidades](../indice/LoV.md) · [Regra e destacamentos](https://wahapedia.ru/wh40k11ed/factions/leagues-of-votann/) · [GW 1.3](https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_leagues_of_votann-vz9hxjarxv-jbt8fzanu4.pdf)
 

@@ -70,7 +70,7 @@ def get(url):
     for attempt in range(3):
         try:
             time.sleep(0.45 + (2 ** attempt if attempt else 0))
-            with build_opener(Redirects).open(req, timeout=50) as res:
+            with build_opener(Redirects).open(req, timeout=15 if url==CONF['export'] else 45) as res:
                 allowed(res.geturl())
                 data = res.read(120_000_001)
                 if not 0 < len(data) <= 120_000_000:
@@ -213,6 +213,7 @@ class Capture:
         targets = {'gw-' + str(i): u for i,u in enumerate(CONF['gw'])}
         targets.update({x or 'appendix': WA+'the-rules/'+(x+'/' if x else '') for x in CONF['rules']})
         targets.update({x: WA+'factions/'+x+'/' for x in CONF['factions']})
+        targets['unbound-adversaries'] = WA+'factions/unbound-adversaries/'
         def download_page(item):
             key, url = item
             try:
@@ -355,14 +356,20 @@ def search(db, term, limit, source):
     query = normalize(term)
     if not query:
         raise ValueError('Informe uma palavra ou seção em inglês')
+    found = 0
     for table,cols in [('trechos','fonte,pos,corpo'),('registros','tabela,linha,dados')]:
         src = cols.split(',')[0]
         sql = f"""SELECT {cols} FROM {table} WHERE instr(busca,?) AND instr(lower({src}),?)
                    ORDER BY CASE WHEN {src} LIKE 'gw-%' THEN 0 ELSE 1 END, length(busca) LIMIT ?"""
         for key, n, body in db.execute(sql,(query,source.lower(),limit)):
+            found += 1
             body = plain(body)
             start = max(0,body.lower().find(term.lower())-130)
             print(f'[{key} @ {n}]',body[start:start+480])
+
+
+    if not found:
+        raise ValueError('Nenhum trecho para a busca e a fonte indicadas.')
 
 
 def select(db, table, key, value):
@@ -395,7 +402,7 @@ def query_unit(db, query):
     show('Datasheets',rows)
     show('Factions',select(db,'Factions','id',sheet['faction_id']))
     show('Source',select(db,'Source','id',sheet['source_id']))
-    if sheet['legend'] not in ('','0','false','False','No'):
+    if sheet['legend'].lower() not in ('','0','false','no','n'):
         print('ATENÇÃO: confira o indicador Legends e a elegibilidade no evento.')
     links = {'ability_id':'Abilities','stratagem_id':'Stratagems','enhancement_id':'Enhancements',
              'detachment_ability_id':'Detachment_abilities'}

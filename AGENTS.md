@@ -15,7 +15,7 @@ Leia a [skill do projeto](.agents/skills/warhammer-40k-11/SKILL.md). Antes de af
 | Unidade ou capítulo | [indice/README.md](indice/README.md) | Abra o arquivo da sigla, por exemplo [LoV](indice/LoV.md). Consulte ID, nome, obra, edição de origem, flags e link. |
 | Fontes iniciais | [fontes.json](fontes.json) | Endereços GW, exportação, páginas de facção e PDFs conhecidos. É uma lista de partida. |
 | O que foi efetivamente coletado | [indice/fontes.json](indice/fontes.json) | URLs e hashes, quantidade por tabela e falhas da execução. Data da coleta difere de publicação e vigência. |
-| Importar e auditar | [docs/atualizacao.md](docs/atualizacao.md) | Rotina, verificações e recuperação. Implementação em [wh40k.py](wh40k.py), testes em [test_wh40k.py](test_wh40k.py) e [workflow](.github/workflows/verificar.yml). |
+| Importar e auditar | [docs/atualizacao.md](docs/atualizacao.md) | Rotina, verificações e recuperação. Atalho para Windows em [Atualizar-40k.cmd](Atualizar-40k.cmd). Implementação em [wh40k.py](wh40k.py), testes em [test_wh40k.py](test_wh40k.py) e [workflow](.github/workflows/verificar.yml). |
 
 ## Acervo pessoal
 
@@ -45,4 +45,4 @@ Os CSVs e a compilação são fontes auxiliares. Cruzar sempre [downloads da GW]
 
 ## Manutenção
 
-Nunca apagar a base anterior por causa de uma falha. Não alterar arquivos do usuário de tentativas anteriores sem inventariá-los. Não colocar o diretório de captura, o banco ou os textos integrais em commits públicos. Ao receber pedido de atualização, usar a rotina documentada e informar as alterações verificadas, as consultas testadas e as fontes ainda pendentes.
+Nunca apagar a base anterior por causa de uma falha. Não alterar arquivos do usuário de tentativas anteriores sem inventariá-los. Não colocar o diretório de captura, o banco ou os textos integrais em commits públicos. Ao receber pedido de atualização, seguir a [skill de atualização](.agents/skills/atualizar-warhammer-40k/SKILL.md) e informar as alterações verificadas, as consultas testadas e as fontes ainda pendentes.
